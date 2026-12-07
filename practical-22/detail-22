@@ -1,0 +1,4 @@
+AIM OF THE PRACTICAL
+A responsive college event webpage contains multiple images, CSS files, and media resources. Test the webpage on different browsers and screen sizes, identify compatibility issues, and optimize its images, CSS, and media resources to improve loading performance.
+ CORE CONCEPT USED
+Cross-Browser Compatibility Testing, Lazy Loading, CLS Prevention & Performance Optimization
